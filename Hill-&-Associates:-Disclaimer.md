@@ -1,0 +1,9 @@
+The [information contained in this website](https://twishort.com/cE1kc) is for general information purposes only.
+
+The information is provided by "[Hill & Associates Ltd](https://blazetheodore12.wordpress.com/2016/05/06/hill-associates-ltd-hong-kong-corporate-intelligence-disclaimer/)" (H&A) and whilst we endeavor to keep the information up-to-date and correct, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability or availability with respect to the website or the information, products, services, or related graphics contained on the website for any purpose. Any reliance you place on such information is therefore strictly at your own risk.
+
+In no event will we be liable for any loss or damage including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from loss of data or profits arise out of, or in connection with, the use of this website.
+
+Through this website you are able to link to other websites which are not under the control of H&A. We have no control over the nature, [content and availability](http://www.flipsnack.com/FADC567D75E/disclaimer-by-hill-and-associates-corporate-intelligence.html) of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them.
+
+Every effort is made to keep the website up and running smoothly. However, [Hill & Associates](https://blazetheodore12.wordpress.com/2016/05/06/hill-associates-ltd-hong-kong-corporate-intelligence-disclaimer/) takes no responsibility for, and will not be liable for, the website being temporarily unavailable due to technical issues beyond our control.
